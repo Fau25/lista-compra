@@ -5,14 +5,14 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mi Compra</title>
-<meta name="theme-color" content="#F3EEF1">
+<meta name="theme-color" content="#F4F1EC">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Mi Compra">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icono-180.png">
 <link rel="icon" href="icono-192.png">
-<link rel="preload" href="fuentes/sora-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/inter-tight-600.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 :root{
   --bg:#F5F1E8; --sup:#FFFFFF; --sup2:#EFEADF; --texto:#1F2A24; --texto2:#6A675E;
@@ -326,19 +326,20 @@ nav.menu button[aria-current="page"]::after{content:"";position:absolute;bottom:
 /* ======================= v16 · ESTILO «AURORA · ALBA» (el mismo que el resto de apps) =======================
    Fondo claro con brumas lavanda, menta y melocotón; cristal blanco; todo en Sora con jerarquía por pesos;
    acento melocotón mate en lo activo y lavanda para textos de acción. Siempre claro (se quitó «Apariencia»). */
-@font-face{font-family:"Sora";src:url("fuentes/sora-400.woff2") format("woff2");font-weight:300 400;font-display:swap}
-@font-face{font-family:"Sora";src:url("fuentes/sora-500.woff2") format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:"Sora";src:url("fuentes/sora-600.woff2") format("woff2");font-weight:600;font-display:swap}
-@font-face{font-family:"Sora";src:url("fuentes/sora-700.woff2") format("woff2");font-weight:700 900;font-display:swap}
+@font-face{font-family:"Sora";src:url("fuentes/inter-tight-300.woff2") format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:"Sora";src:url("fuentes/inter-tight-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Sora";src:url("fuentes/inter-tight-500.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Sora";src:url("fuentes/inter-tight-600.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Sora";src:url("fuentes/inter-tight-600.woff2") format("woff2");font-weight:700 900;font-display:swap}
 :root,:root:root,:root[data-theme],:root:not([data-theme="light"]){
-  --bg:#F3EEF1; --sup:rgba(255,255,255,.62); --sup2:rgba(255,255,255,.42); --texto:#2A2433; --texto2:#857D92;
-  --pri:#6F5CC4; --pri-fuerte:#FFCBB3; --sobre-pri:#2A2433; --niebla:rgba(211,198,255,.45); --sobre-niebla:#2A2433;
+  --bg:#F4F1EC; --sup:rgba(255,255,255,.62); --sup2:rgba(255,255,255,.42); --texto:#18161C; --texto2:#5F5968;
+  --pri:#6F5CC4; --pri-fuerte:#FFB89A; --sobre-pri:#18161C; --niebla:rgba(211,198,255,.45); --sobre-niebla:#18161C;
   --linea:rgba(42,36,51,.09); --casilla:rgba(42,36,51,.24); --vidrio:rgba(243,238,241,.8);
   --sombra:0 10px 30px rgba(120,100,140,.10); --aviso:#C08A2E; --error:#B9503F; --borde:1px solid rgba(255,255,255,.95);
   color-scheme:light;
 }
-html{background:#F3EEF1}
-body{font-family:"Sora",system-ui,-apple-system,sans-serif;letter-spacing:-.01em;background:radial-gradient(60% 40% at 8% 4%,rgba(190,172,255,.5),transparent 70%),radial-gradient(50% 35% at 96% 22%,rgba(160,226,205,.4),transparent 70%),radial-gradient(55% 40% at 70% 102%,rgba(255,186,164,.45),transparent 70%),#F3EEF1;background-attachment:fixed}
+html{background:#F4F1EC}
+body{font-family:"Sora",system-ui,-apple-system,sans-serif;letter-spacing:-.01em;background:radial-gradient(60% 40% at 8% 4%,rgba(190,172,255,.5),transparent 70%),radial-gradient(50% 35% at 96% 22%,rgba(160,226,205,.4),transparent 70%),radial-gradient(55% 40% at 70% 102%,rgba(255,186,164,.45),transparent 70%),#F4F1EC;background-attachment:fixed}
 .cab h1,.cab-tienda h2{font-weight:600;letter-spacing:-.04em}
 .hoja h2,.cab-seccion b{font-weight:600;letter-spacing:-.03em}
 .txt b,.tarjeta .nom,.f-tienda .txt b{letter-spacing:-.015em}
@@ -369,12 +370,12 @@ nav.menu{border-top:var(--borde)}
 .segmento{background:rgba(255,255,255,.5);border:var(--borde)}
 .segmento button.on{background:var(--pri-fuerte);color:var(--texto)}
 .barra{background:rgba(42,36,51,.08)}
-.barra i{background:linear-gradient(90deg,#D3C6FF,#FFCBB3)}
+.barra i{background:linear-gradient(90deg,#D3C6FF,#FFB89A)}
 nav.menu button[aria-current="page"]{color:var(--texto)}
 nav.menu button[aria-current="page"]::after{width:22px;height:4px;border-radius:2px;background:#FFB394}
 .punto.ok{background:#3E9A7A}
 .aviso{background:var(--texto);color:#fff}
-.aviso button{color:#FFCBB3}
+.aviso button{color:#FFB89A}
 @media (min-width:1024px){
   #v-lista,#v-habituales{background:rgba(255,255,255,.5);border:var(--borde);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
   #v-lista::before,#v-productos::before,#v-habituales::before{font-weight:600;letter-spacing:-.03em}
@@ -383,13 +384,65 @@ nav.menu button[aria-current="page"]::after{width:22px;height:4px;border-radius:
 nav.menu{left:50%;right:auto;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);padding:5px;border-radius:999px;
   background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.95);box-shadow:0 10px 30px rgba(120,100,140,.14)}
 nav.menu .envoltura{height:auto;padding:0;gap:4px}
-nav.menu button{flex:none;min-width:64px;height:52px;padding:0 14px;border-radius:999px;gap:2px;font-size:11px;font-weight:600;color:#6E6680}
+nav.menu button{flex:none;min-width:64px;height:52px;padding:0 14px;border-radius:999px;gap:2px;font-size:11px;font-weight:600;color:#55505E}
 nav.menu button .i{width:20px;height:20px}
-nav.menu button[aria-current="page"]{background:#FFCBB3;color:#2A2433}
+nav.menu button[aria-current="page"]{background:#FFB89A;color:#18161C}
 nav.menu button[aria-current="page"]::after{display:none}
 .cab h1{font-size:30px}
 main{padding-bottom:calc(100px + env(safe-area-inset-bottom))}
 .aviso{bottom:calc(90px + env(safe-area-inset-bottom))}
+
+/* ======================= v18 · ESTILO «ÍNDICE SUAVE» (el mismo que Mis apps v34) =======================
+   Papel crudo plano, tinta casi negra, Inter Tight (los archivos se cargan con el nombre de familia "Sora"),
+   filas con filete fino, casillas cuadradas, pastillas grises y sin degradados. Melocotón = actuar; lavanda = destacado. */
+:root,:root:root,:root[data-theme],:root:not([data-theme="light"]){
+  --bg:#F4F1EC; --sup:rgba(24,22,28,.05); --sup2:rgba(24,22,28,.04); --texto:#18161C; --texto2:#55505E;
+  --pri:#18161C; --pri-fuerte:#18161C; --sobre-pri:#F4F1EC; --niebla:rgba(24,22,28,.06); --sobre-niebla:#18161C;
+  --linea:rgba(24,22,28,.14); --casilla:#18161C; --vidrio:#F4F1EC; --sombra:none; --borde:1px solid transparent}
+html{background:#F4F1EC}
+body{background:#F4F1EC!important;font-variant-numeric:tabular-nums}
+*{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+header.cab{background:#F4F1EC;border-bottom:0}
+.cab .envoltura{height:auto;min-height:76px;padding-top:12px;align-items:flex-end;padding-bottom:6px}
+.cab h1{font-size:56px;font-weight:500;letter-spacing:-.045em;line-height:.95}
+.btn-perfil{background:rgba(24,22,28,.06)!important}
+.buscador input{background:transparent;border:0;border-bottom:2px solid #18161C;border-radius:0;box-shadow:none;padding-left:34px}
+.buscador input:focus{box-shadow:none;border-bottom-color:#6F5CC4}
+.buscador .lupa{left:2px;color:#18161C}
+.resumen,.lista-sec,.cab-seccion,.grupo,.bloque,.receta,.sug,.chip-f,.progreso .caja{border:0;box-shadow:none}
+.resumen,.lista-sec,.bloque,.grupo{border-radius:22px}
+.fila{background:transparent;border:0;border-bottom:1px solid rgba(24,22,28,.14);border-radius:0;margin:0;box-shadow:none}
+.lista-sec .fila,.lista-sec button{border-bottom-color:rgba(24,22,28,.1)}
+.fila .txt b{font-weight:400;font-size:17px;letter-spacing:-.01em}
+.casilla{border-radius:7px;width:22px;height:22px;border:1.75px solid #18161C;background:transparent}
+.hecho .casilla{background:#18161C;border-color:#18161C;color:#F4F1EC}
+.ico-sec,.lista-sec button:nth-child(3n+2) .ico-sec,.lista-sec button:nth-child(3n) .ico-sec{background:rgba(24,22,28,.06)!important;border-radius:12px}
+.tarjeta{border:0;box-shadow:none}
+.btn-mas.en,.chip-f.on,.insignia.todo,.ingr.tengo .marca,.segmento button.on{background:#18161C;border-color:#18161C;color:#F4F1EC}
+.interruptor[aria-checked="true"]{background:#18161C}
+.segmento{background:rgba(24,22,28,.06);border:0}
+.barra{background:rgba(24,22,28,.12)}.barra i{background:#18161C}
+.hoja{background:#F4F1EC}
+#tienda{background:#F4F1EC}
+.velo{background:rgba(24,22,28,.28)}
+.campo{background:#fff;border-color:rgba(24,22,28,.14)}
+.campo:focus{border-color:#18161C}
+.aviso{background:#18161C;color:#F4F1EC;border-radius:18px}
+.aviso button{color:#FFB89A}
+/* «Modo tienda» y otros botones de acción, en melocotón con filete */
+.btn-pri{background:#FFB89A!important;color:#18161C!important;box-shadow:inset 0 0 0 1px rgba(24,22,28,.22)}
+/* títulos de sección: 13 px en minúscula, sin espaciado */
+.tit-sec,.h-sec{font-size:13px;font-weight:600;letter-spacing:0;text-transform:none;color:#55505E}
+/* Menú: iconos con nombre a la izquierda, la activa con pastilla tras el icono */
+nav.menu{left:14px;right:auto;transform:none;bottom:calc(22px + env(safe-area-inset-bottom));padding:0;border:0;border-radius:0;background:transparent;box-shadow:none}
+nav.menu::before{content:"";position:fixed;left:0;right:0;bottom:0;height:calc(112px + env(safe-area-inset-bottom));background:linear-gradient(rgba(244,241,236,0),#F4F1EC 38%);z-index:-1;pointer-events:none}
+nav.menu .envoltura{gap:0}
+nav.menu button{min-width:0;width:72px;height:52px;padding:0;border-radius:0;gap:3px;font-size:11px;font-weight:500;color:#5F5968;background:transparent!important}
+nav.menu button .i{box-sizing:content-box;width:20px;height:20px;padding:3px 14px;border-radius:999px}
+nav.menu button[aria-current="page"]{color:#18161C;font-weight:600}
+nav.menu button[aria-current="page"] .i{background:rgba(24,22,28,.09)}
+main{padding-bottom:calc(120px + env(safe-area-inset-bottom))}
+.aviso{bottom:calc(104px + env(safe-area-inset-bottom))}
 </style>
 </head>
 <body>

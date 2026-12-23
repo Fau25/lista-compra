@@ -1,5 +1,5 @@
-const VERSION = "mi-compra-v17";
-const APP = ["./", "index.html", "manifest.json", "icono-180.png", "icono-192.png", "tienda.html", "manifest-tienda.json", "tienda-180.png", "fuentes/sora-400.woff2", "fuentes/sora-500.woff2", "fuentes/sora-600.woff2", "fuentes/sora-700.woff2"];
+const VERSION = "mi-compra-v18";
+const APP = ["./", "index.html", "manifest.json", "icono-180.png", "icono-192.png", "tienda.html", "manifest-tienda.json", "tienda-180.png", "fuentes/inter-tight-300.woff2", "fuentes/inter-tight-400.woff2", "fuentes/inter-tight-500.woff2", "fuentes/inter-tight-600.woff2", "fuentes/inter-tight-600.woff2"];
 const DATOS = ["catalogo.json"];
 
 self.addEventListener("install", e => {
